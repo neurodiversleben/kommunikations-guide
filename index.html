@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>So bin ich — und so meine ich das eigentlich | neurodiversleben</title>
+<meta name="description" content="Der ausfüllbare Übersetzungshelfer für alle, die ständig falsch verstanden werden. Du füllst ihn aus, gibst ihn weiter — und musst dich nie wieder von Grund auf erklären." />
+
+<!-- ============ META PIXEL (gleiche ID wie Quiz) ============ -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1850603119282068');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1850603119282068&ev=PageView&noscript=1"/></noscript>
+<!-- ========================================================= -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Epilogue:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --cream:#f2f0eb;
+    --ink:#18160f;
+    --lila:#5b2d8e;
+    --lime:#c8e832;
+    --ink-soft:#56524a;
+    --line:#d9d6cd;
+    --card:#fbfaf7;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--cream);color:var(--ink);
+    font-family:'Epilogue',sans-serif;line-height:1.6;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.035;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .wrap{position:relative;z-index:1;max-width:780px;margin:0 auto;padding:0 22px;}
+  section{position:relative;z-index:1;}
+
+  /* ---- nav ---- */
+  .nav{max-width:780px;margin:0 auto;padding:24px 22px;display:flex;justify-content:space-between;align-items:center;}
+  .nav .brand{font-family:'Syne',sans-serif;font-weight:700;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:var(--lila);}
+  .nav a.mini{font-family:'Syne',sans-serif;font-weight:700;font-size:.85rem;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--lime);padding-bottom:2px;}
+
+  /* ---- buttons ---- */
+  .btn{
+    font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;
+    background:var(--ink);color:var(--cream);border:none;border-radius:999px;
+    padding:17px 34px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.5em;
+    transition:transform .15s ease,background .2s ease;
+  }
+  .btn:hover{transform:translateY(-2px);background:var(--lila);}
+  .btn.lime{background:var(--lime);color:var(--ink);}
+  .btn.lime:hover{background:var(--ink);color:var(--lime);}
+
+  /* ---- hero ---- */
+  .hero{padding:40px 0 60px;}
+  .eyebrow{font-family:'Syne',sans-serif;font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lila);margin-bottom:20px;}
+  h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(2.3rem,7vw,3.6rem);line-height:1.02;letter-spacing:-.015em;margin-bottom:22px;}
+  h1 .mark{background:linear-gradient(180deg,transparent 52%,var(--lime) 52%);padding:0 .05em;box-decoration-break:clone;-webkit-box-decoration-break:clone;}
+  .hero .sub{font-size:1.2rem;color:var(--ink-soft);max-width:56ch;margin-bottom:32px;}
+  .hero .trust{font-size:.9rem;color:var(--ink-soft);margin-top:18px;}
+
+  /* ---- section heads ---- */
+  h2{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.7rem,4.5vw,2.3rem);line-height:1.1;letter-spacing:-.01em;margin-bottom:22px;}
+  .lead{font-size:1.12rem;color:var(--ink);margin-bottom:18px;}
+  .lead.soft{color:var(--ink-soft);}
+
+  .band{padding:56px 0;border-top:1px solid var(--line);}
+  .band.ink{background:var(--ink);color:var(--cream);border:none;}
+  .band.ink h2{color:#fff;}
+  .band.ink .lead{color:#d8d4cb;}
+
+  /* ---- pain list ---- */
+  .pain{display:flex;flex-direction:column;gap:14px;margin:8px 0 26px;}
+  .pain .item{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:18px 22px;font-size:1.05rem;}
+  .pain .item b{font-weight:600;}
+  .quotes{font-style:italic;color:var(--ink-soft);font-size:1.05rem;margin:6px 0 24px;line-height:1.7;}
+  .punch{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;line-height:1.3;}
+  .punch .mark{background:linear-gradient(180deg,transparent 58%,var(--lime) 58%);}
+
+  /* ---- inside list ---- */
+  .inside{display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px;}
+  .inside .row{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);}
+  .inside .row:last-child{border-bottom:none;}
+  .inside .num{font-family:'Syne',sans-serif;font-weight:700;color:var(--lime);font-size:.95rem;min-width:28px;padding-top:2px;}
+  .inside .txt b{font-weight:600;color:#fff;}
+  .inside .txt span{color:#cfcbc1;display:block;font-size:.95rem;margin-top:2px;}
+
+  /* ---- highlight (das bin ich) ---- */
+  .highlight{background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:34px 30px;margin-top:10px;}
+  .highlight .tag{font-family:'Syne',sans-serif;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lila);margin-bottom:12px;}
+  .highlight h3{font-family:'Syne',sans-serif;font-weight:800;font-size:1.5rem;margin-bottom:14px;}
+  .highlight p{color:var(--ink-soft);}
+
+  /* ---- for whom ---- */
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:10px;}
+  .cols .col{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:24px;}
+  .cols h4{font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;margin-bottom:14px;}
+  .cols ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+  .cols li{font-size:1rem;padding-left:26px;position:relative;color:var(--ink-soft);}
+  .cols li::before{position:absolute;left:0;top:0;font-family:'Syne',sans-serif;font-weight:700;}
+  .cols .yes li::before{content:"✓";color:var(--lila);}
+  .cols .no li::before{content:"–";color:#b9b5ab;}
+  @media(max-width:560px){.cols{grid-template-columns:1fr;}}
+
+  /* ---- price card ---- */
+  .price-card{background:var(--ink);color:var(--cream);border-radius:26px;padding:44px 34px;text-align:center;}
+  .price-card .price{font-family:'Syne',sans-serif;font-weight:800;font-size:3.2rem;line-height:1;margin:6px 0 4px;}
+  .price-card .price small{font-size:1.1rem;font-weight:700;color:#cfcbc1;}
+  .price-card .what{color:#d8d4cb;margin:18px auto 26px;max-width:44ch;}
+  .price-card .btn{font-size:1.15rem;padding:18px 40px;}
+  .price-card .ps{font-size:.85rem;color:#a9a499;margin-top:18px;}
+
+  /* ---- faq ---- */
+  .faq details{border-bottom:1px solid var(--line);padding:18px 0;}
+  .faq summary{font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";font-size:1.5rem;color:var(--lila);transition:transform .2s ease;}
+  .faq details[open] summary::after{transform:rotate(45deg);}
+  .faq p{margin-top:12px;color:var(--ink-soft);}
+
+  footer{padding:50px 0 60px;text-align:center;border-top:1px solid var(--line);}
+  footer .claim{font-family:'Syne',sans-serif;font-weight:700;color:var(--lila);margin-bottom:6px;}
+  footer .small{font-size:.82rem;color:#a09b90;}
+  footer a{color:var(--ink-soft);}
+</style>
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <nav class="nav">
+    <span class="brand">neurodiversleben</span>
+    <a class="mini" href="#holen">Guide holen</a>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Ausfüllbarer Guide · zum Weitergeben</div>
+      <h1>So bin ich — und so meine ich das <span class="mark">eigentlich</span></h1>
+      <p class="sub">Der ausfüllbare Übersetzungshelfer für alle, die ständig falsch verstanden werden — obwohl sie es gut meinen. Du füllst ihn aus, gibst ihn weiter, und musst dich nie wieder von Grund auf erklären.</p>
+      <a class="btn" href="#holen" onclick="track()">Den Guide holen →</a>
+      <p class="trust">Sofort-Download · PDF zum Ausfüllen &amp; Weitergeben · differently wired statt kaputt</p>
+    </div>
+  </header>
+
+  <!-- ============ PAIN ============ -->
+  <section class="band">
+    <div class="wrap">
+      <h2>Kennst du das?</h2>
+      <div class="pain">
+        <div class="item">Du sagst etwas ehrlich — und plötzlich bist du „die Schroffe“, obwohl du es nett gemeint hast.</div>
+        <div class="item">Du wirst still, um aufzuladen — und jemand fühlt sich abgewiesen und zieht sich gekränkt zurück.</div>
+        <div class="item">Du erklärst dich zum hundertsten Mal — und bist erschöpft, bevor das Gespräch überhaupt richtig angefangen hat. Und mit der Zeit nagt es: das Gefühl, grundsätzlich nicht gesehen zu werden, egal wie sehr du dich bemühst.</div>
+      </div>
+      <p class="quotes">„Stell dich nicht so an.“ · „Das war doch gar nicht so gemeint.“ · „Warum bist du auf einmal so kalt?“</p>
+      <p class="punch">Das Problem ist nicht, dass mit dir etwas nicht stimmt. <span class="mark">Es ist eine Übersetzung, die fehlt.</span></p>
+    </div>
+  </section>
+
+  <!-- ============ REFRAME ============ -->
+  <section class="band">
+    <div class="wrap">
+      <h2>Du bist nicht kaputt. Du bist anders verkabelt.</h2>
+      <p class="lead">Es gibt ein Konzept aus der Forschung, das Double-Empathy-Problem. Die Kurzfassung: Missverständnisse zwischen neurodivergenten und neurotypischen Menschen — also unterschiedlich verkabelten Gehirnen — entstehen nicht, weil eine Seite defekt ist. Sondern weil zwei Kommunikationsstile aufeinandertreffen, die sich gegenseitig schwer lesen.</p>
+      <p class="lead soft">Du strengst dich täglich an, andere zu verstehen. Nur andersrum passiert das selten. Genau diese Lücke schließt der Guide — nicht, indem du dich änderst, sondern indem du übersetzt.</p>
+    </div>
+  </section>
+
+  <!-- ============ WHAT IT IS ============ -->
+  <section class="band">
+    <div class="wrap">
+      <h2>Kein weiteres PDF, das dir erklärt, was mit dir los ist.</h2>
+      <p class="lead">Das weißt du selbst am besten. „So bin ich“ ist ein ausfüllbarer Übersetzungshelfer, den du <b>weitergibst</b> — an Partner:in, Familie, das Team.</p>
+      <p class="lead soft">Du füllst die Stellen aus, die zu dir passen. Was nicht passt, lässt du leer. Am Ende drückst du der anderen Person deine Seite der Geschichte in die Hand — warm, klar, ohne Anklage. Statt dich immer wieder neu zu erklären, gibst du ihnen einmal das, was sie wirklich brauchen, um dich zu verstehen.</p>
+    </div>
+  </section>
+
+  <!-- ============ INSIDE ============ -->
+  <section class="band ink">
+    <div class="wrap">
+      <h2>Was drin ist</h2>
+      <p class="lead">Neun Bausteine zu den häufigsten Reibungspunkten — jeder mit einem kurzen Erklärtext in meiner Stimme und Feldern, die du mit deinen eigenen Beispielen füllst:</p>
+      <div class="inside">
+        <div class="row"><span class="num">01</span><span class="txt"><b>Direktheit &amp; Ehrlichkeit</b><span>Warum deine Klarheit Respekt ist, kein Angriff.</span></span></div>
+        <div class="row"><span class="num">02</span><span class="txt"><b>Wörtlichnehmen &amp; klare Ansagen</b><span>Warum eine klare Bitte für dich ein Geschenk ist.</span></span></div>
+        <div class="row"><span class="num">03</span><span class="txt"><b>Smalltalk &amp; soziale Skripte</b><span>Warum die leichte Plauderei für dich Arbeit ist.</span></span></div>
+        <div class="row"><span class="num">04</span><span class="txt"><b>Telefon, Text &amp; Reaktionszeit</b><span>Warum verzögerte Antworten nichts über Zuneigung sagen.</span></span></div>
+        <div class="row"><span class="num">05</span><span class="txt"><b>Infodumping &amp; tiefe Themen</b><span>Warum dein Erzählen Nähe ist, kein Monolog.</span></span></div>
+        <div class="row"><span class="num">06</span><span class="txt"><b>Augenkontakt, Stimming &amp; Körpersprache</b><span>Warum Wegschauen besseres Zuhören sein kann.</span></span></div>
+        <div class="row"><span class="num">07</span><span class="txt"><b>Reizüberlastung &amp; Rückzug</b><span>Warum Stille Aufladen heißt, nicht Abwendung.</span></span></div>
+        <div class="row"><span class="num">08</span><span class="txt"><b>Wenn Kritik wie ein Schlag trifft (RSD)</b><span>Warum ein kühler Ton dich abstürzen lassen kann.</span></span></div>
+        <div class="row"><span class="num">09</span><span class="txt"><b>Energie &amp; Masking</b><span>Was es kostet, „normal“ zu wirken.</span></span></div>
+      </div>
+      <p class="lead soft" style="margin-top:24px;">Dazu die ausfüllbare <b style="color:#fff;">„Das bin ich“-Seite</b> zum Weitergeben und ein eigener, warmer Abschnitt <b style="color:#fff;">für die Person, die das liest</b>.</p>
+    </div>
+  </section>
+
+  <!-- ============ HIGHLIGHT ============ -->
+  <section class="band">
+    <div class="wrap">
+      <div class="highlight">
+        <div class="tag">Das Herzstück</div>
+        <h3>Die „Das bin ich“-Seite</h3>
+        <p>Eine einzige Seite, auf der du das Wichtigste zusammenfasst: wie du kommunizierst, wann du dich zurückziehst, was dir hilft, was wehtut, was du dir wünschst. Die druckst oder schickst du der Person, die dich besser verstehen soll. Stell dir vor, du müsstest nie wieder den Satz sagen: „Das war doch gar nicht so gemeint.“</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOR WHOM ============ -->
+  <section class="band">
+    <div class="wrap">
+      <h2>Für wen das ist</h2>
+      <div class="cols">
+        <div class="col">
+          <h4>Passt, wenn…</h4>
+          <ul class="yes">
+            <li>du dich oft falsch verstanden fühlst, obwohl du es gut meinst</li>
+            <li>du neurodivergent bist (diagnostiziert oder für dich erkannt)</li>
+            <li>du müde bist, dich immer wieder selbst zu erklären</li>
+            <li>du dir wünschst, dass dein Umfeld dich endlich versteht</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Passt nicht, wenn…</h4>
+          <ul class="no">
+            <li>du eine klinische Diagnose oder Therapie suchst</li>
+            <li>du eine Anleitung willst, „normaler“ zu werden</li>
+            <li>du erwartest, dass sich nur die andere Seite ändert</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICE / CTA ============ -->
+  <section class="band" id="holen">
+    <div class="wrap">
+      <div class="price-card">
+        <div class="eyebrow" style="color:var(--lime);">Sofort-Download</div>
+        <!-- PREIS: hier deinen finalen Preis eintragen -->
+        <div class="price">€19 <small>einmalig</small></div>
+        <p class="what">Der komplette ausfüllbare Guide als PDF — neun Bausteine, die „Das bin ich“-Seite und der Abschnitt für dein Gegenüber. Einmal kaufen, beliebig oft ausfüllen und weitergeben.</p>
+        <!-- GUMROAD: href durch deinen echten Produkt-Link ersetzen -->
+        <a class="btn lime" href="https://neurodiversleben.gumroad.com/l/xtemb" onclick="track()">Jetzt holen →</a>
+        <p class="ps">Sichere Zahlung über Gumroad · Sofortiger Download · differently wired statt kaputt</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="band">
+    <div class="wrap">
+      <h2>Häufige Fragen</h2>
+      <div class="faq">
+        <details>
+          <summary>Ist das eine Diagnose oder Therapie?</summary>
+          <p>Nein. Ich bin keine Ärztin und keine Therapeutin. Der Guide kommt aus gelebter Erfahrung und aus dem, was mir viele ähnlich verkabelte Menschen zurückspiegeln. Er ersetzt keine Diagnose und keine Behandlung — er hilft dir, dich verständlich zu machen.</p>
+        </details>
+        <details>
+          <summary>Brauche ich eine Diagnose, um den Guide zu nutzen?</summary>
+          <p>Nein. Ob diagnostiziert oder für dich selbst erkannt — wenn du dich in den Reibungspunkten wiederfindest, ist der Guide für dich gemacht.</p>
+        </details>
+        <details>
+          <summary>Wie fülle ich ihn aus?</summary>
+          <p>Du bekommst ein PDF, das du am Bildschirm ausfüllen oder ausdrucken und handschriftlich beschriften kannst. Zu jedem Feld gibt es Beispiele, die dir den Einstieg leicht machen — leere Felder lähmen, die Beispiele machen es machbar.</p>
+        </details>
+        <details>
+          <summary>Muss ich alles ausfüllen?</summary>
+          <p>Nein. Du suchst dir aus, was für dich und für eine bestimmte Beziehung wirklich zählt. Was nicht passt, lässt du leer.</p>
+        </details>
+        <details>
+          <summary>Was passiert nach dem Kauf?</summary>
+          <p>Du wirst zu Gumroad weitergeleitet, zahlst sicher und lädst den Guide sofort herunter. Kein Warten, kein Abo.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="wrap">
+      <div class="claim">neurodiversleben</div>
+      <p class="small">differently wired statt kaputt · @neurodiversleben</p>
+    </div>
+  </footer>
+
+<script>
+  // Klick auf einen der Kauf-/Hol-Buttons als Custom Event (optional fürs Tracking)
+  function track(){ if(window.fbq) fbq('trackCustom','GuideCTAClick'); }
+</script>
+</body>
+</html>
